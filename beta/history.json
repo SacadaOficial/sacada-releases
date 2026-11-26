@@ -1,0 +1,20 @@
+[
+  {
+    "schemaVersion": 1,
+    "applicationId": "br.com.sacada.app.beta",
+    "versionName": "0.1.0-beta",
+    "versionCode": 16,
+    "channel": "beta",
+    "publishedAt": "2026-11-26T18:16:22Z",
+    "minimumSupportedVersionCode": 1,
+    "mandatory": false,
+    "downloadUrl": "https://github.com/SacadaOficial/sacada-releases/releases/download/v0.1.0-beta.16/sacada-beta-0.1.0-beta-16.apk",
+    "sizeBytes": 2941571,
+    "sha256": "66270a01087b041c342df8f5b9b11b913a5f155d36ac60df14bdc35a01dc6f57",
+    "changelog": [
+      "Nova trilha de aprendizado: Unidade 1, Apresente-se.",
+      "Melhorias na conta, no progresso e no visual do app."
+    ],
+    "commitSha": "54306ab2ff2db2a480bcc54246a451ee059d4840"
+  }
+]
